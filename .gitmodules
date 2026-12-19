@@ -1,0 +1,9 @@
+[submodule "external/library"]
+	path = external/library
+	url = https://github.com/khalilhenoud/library.git
+[submodule "external/windowing"]
+	path = external/windowing
+	url = https://github.com/khalilhenoud/windowing.git
+[submodule "external/texture"]
+	path = external/texture
+	url = https://github.com/khalilhenoud/texture.git
