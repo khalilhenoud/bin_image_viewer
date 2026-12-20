@@ -4,8 +4,11 @@ cmake_minimum_required(VERSION 3.22)
 set (CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
 set (CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
 
+set(HAS_STANDALONE_PREDECESSOR True)
+
 # set the project name
 project(bin_image_viewer VERSION 1.0)
+
 
 # DOWNLOAD ALL THE SUBMODULES
 find_package(Git QUIET)

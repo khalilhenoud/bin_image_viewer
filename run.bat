@@ -1,1 +1,1 @@
-build\debug\bin_image_viewer
+build\debug\bin_image_viewer "F:\\data\\level1\\textures\\" "door03_2_fbr.bin"
